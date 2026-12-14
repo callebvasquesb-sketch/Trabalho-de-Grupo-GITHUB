@@ -9,14 +9,13 @@ Bug corrigido na base da conversa e de três cafés
 Troquei o código de emergência por código de expediente
 O código agora faz sentido até para mim
 Matei o bug. Ele tinha uma segunda fase.
-FALAAA PAPAII
-Iniciei os commits
-Vejo que há um bug
-Vou tentar descobrir o bug
-Vou tentar descobrir mas nao esta facil
-Erro detetado na linha x
-Irei resolver depois do almoço
-Voltei do almoço
-Erro a ser resolvido
-1...2... processando
-Feito 
+A base de dados voltou a falar comigo
+O loop infinito finalmente teve um fim
+Promovi uma gambiarra a solução oficial
+O login já deixa entrar. Grande avanço.
+Apaguei código. O projeto melhorou. Ficámos todos confusos.
+O README agora explica como ligar a máquina
+Resolvi o conflito. O Git e eu continuamos amigos.
+Os testes passaram. Tirei print para ninguém duvidar.
+O projeto já cabe no telemóvel sem fazer ginástica
+Último commit de hoje, segundo o meu eu de agora
